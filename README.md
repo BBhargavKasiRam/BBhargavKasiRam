@@ -9,9 +9,9 @@
 
 ## 🚀 About Me
 
-- 🎓 I’m a **Final Year Student** at [Indian Institute of Information Technology, Allahabad](https://www.iiita.ac.in/)
+- 🎓 I’m a **Second Year Student** at [Indian Institute of Information Technology, Allahabad](https://www.iiita.ac.in/)
 - 💻 Pursuing **Information Technology**
-- 📊 Current CGPA: **9.21 / 10**
+- 📊 Current CGPA: **8.18 / 10**
 - 🌱 Passionate about **Full-Stack Development**, **DevOps**, and exploring everything about tech
 - 🤝 Open to collaborate on impactful projects and hackathons
 
@@ -25,32 +25,16 @@
 
 ---
 
-## 🏆 GitHub Stats & Streak
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vatsalbhuva&show_icons=true&theme=radical" height="150" alt="stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vatsalbhuva&theme=radical" height="150" alt="streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vatsalbhuva&layout=compact&theme=radical" height="150" alt="languages"/>
-</p>
-
----
-
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://your-portfolio-link.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-4CAF50?style=for-the-badge&logo=About.me&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/yourlinkedin" target="_blank">
+  <a href="www.linkedin.com/in/bobbari-bhargav-kasi-ram-b8ba3b326" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:youremail@gmail.com" target="_blank">
+  <a href="mailto:kasiram@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://instagram.com/yourinsta" target="_blank">
+  <a href="[https://instagram.com/yourinsta](https://www.instagram.com/bbkr5473/)" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
