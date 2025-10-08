@@ -1,5 +1,5 @@
 <!-- Profile Header -->
-<h1 align="center">Hey there 👋, I'm <span style="color:#4CAF50;">Vatsal Bhuva</span></h1>
+<h1 align="center">Hey there 👋, I'm <span style="color:#4CAF50;">KASI</span></h1>
 
 <p align="center">
   <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="400" alt="coding gif"/>
